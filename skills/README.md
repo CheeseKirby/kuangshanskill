@@ -2,9 +2,6 @@
 
 本目录是为 `mine-geohazard-expert` agent 配套的领域 skill 集合，遵循 Anthropic Claude Skill 格式。
 
-## 什么是 skill
-
-skill 是一组在特定任务触发时由 agent 主动加载的"操作手册"。与 agent 提示词中的"知识域"（静态背景知识）不同，skill 提供**可复用的工作流、判据表、模板、脚本与权威参考清单**，使 agent 在面对具体任务时能按结构化步骤产出专家级输出。
 
 每个 skill 目录包含：
 
